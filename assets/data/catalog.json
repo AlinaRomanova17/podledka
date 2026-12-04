@@ -1,0 +1,103 @@
+{
+  "settings": {
+    "brand": "Подлёдка",
+    "city": "Рогачёв",
+    "phone": "+375 (00) 000-00-00",
+    "viber": "+375000000000",
+    "whatsapp": "375000000000",
+    "telegram": "podledka",
+    "email": "podledka@example.com",
+    "lead_time": "1–2 недели"
+  },
+  "shapes": [
+    { "id": "kaplya", "name": "Капля", "desc": "Классика для окуня и плотвы. Плавная игра, уверенно держит амплитуду.", "sizes": [2.5, 3, 3.5, 4] },
+    { "id": "muravey", "name": "Муравей", "desc": "Сегментное тело, похожее на насекомое. Мелкая дробная игра — для капризной рыбы.", "sizes": [2.5, 3, 3.5, 4] },
+    { "id": "uralka", "name": "Уралка", "desc": "Изогнутое тело. Широкая «гуляющая» игра, особенно хороша на леща и густеру.", "sizes": [2.5, 3, 3.5, 4] },
+    { "id": "gvozdik", "name": "Гвоздик", "desc": "Вытянутое тело. Быстро уходит на глубину и вертикально стоит в воде.", "sizes": [2.5, 3, 3.5, 4] }
+  ],
+  "coatings": [
+    { "id": "black", "name": "Чёрный", "hex": "#3a3d42", "roughness": 0.28 },
+    { "id": "silver", "name": "Серебро", "hex": "#e2e5e9", "roughness": 0.22 },
+    { "id": "copper", "name": "Медь", "hex": "#d38a5e", "roughness": 0.26 }
+  ],
+  "sizes": [
+    { "mm": 2.5, "hook": "№16", "weight": "" },
+    { "mm": 3, "hook": "№14", "weight": "" },
+    { "mm": 3.5, "hook": "№12", "weight": "" },
+    { "mm": 4, "hook": "№12", "weight": "" }
+  ],
+  "beadShapes": [
+    { "id": "round", "name": "Круглый" },
+    { "id": "faceted", "name": "Гранёный" },
+    { "id": "cube", "name": "Куб" }
+  ],
+  "beads": [
+    { "id": "red-core", "name": "Красный, чёрная серединка", "hex": "#d40f22", "type": "core" },
+    { "id": "orange-core", "name": "Оранжевый, чёрная серединка", "hex": "#ff6a13", "type": "core" },
+    { "id": "yellow-core", "name": "Жёлтый, чёрная серединка", "hex": "#ffc61a", "type": "core" },
+    { "id": "green-core", "name": "Зелёный, чёрная серединка", "hex": "#21b04b", "type": "core" },
+    { "id": "red", "name": "Красный прозрачный", "hex": "#e0102a", "type": "glass" },
+    { "id": "ruby", "name": "Рубин", "hex": "#9c0b2e", "type": "glass" },
+    { "id": "orange", "name": "Оранжевый прозрачный", "hex": "#ff7417", "type": "glass" },
+    { "id": "amber", "name": "Янтарь", "hex": "#e89a1c", "type": "glass" },
+    { "id": "yellow", "name": "Жёлтый прозрачный", "hex": "#ffd21f", "type": "glass" },
+    { "id": "green", "name": "Зелёный прозрачный", "hex": "#1fa44a", "type": "glass" },
+    { "id": "olive", "name": "Оливковый", "hex": "#8a8f1c", "type": "glass" },
+    { "id": "aqua", "name": "Аквамарин", "hex": "#2bb7c4", "type": "glass" },
+    { "id": "blue", "name": "Синий прозрачный", "hex": "#1f56d6", "type": "glass" },
+    { "id": "violet", "name": "Фиолетовый", "hex": "#7a2fc4", "type": "glass" },
+    { "id": "crystal", "name": "Хрусталь", "hex": "#e9eef2", "type": "glass" },
+    { "id": "smoke", "name": "Дымчатый", "hex": "#6b6660", "type": "glass" },
+    { "id": "white-op", "name": "Белый", "hex": "#f4f2ec", "type": "opaque" },
+    { "id": "black-op", "name": "Чёрный", "hex": "#151517", "type": "opaque" },
+    { "id": "red-op", "name": "Красный непрозрачный", "hex": "#c8102e", "type": "opaque" },
+    { "id": "orange-op", "name": "Оранжевый непрозрачный", "hex": "#f26a1b", "type": "opaque" },
+    { "id": "yellow-op", "name": "Жёлтый непрозрачный", "hex": "#f6c518", "type": "opaque" },
+    { "id": "green-op", "name": "Зелёный непрозрачный", "hex": "#2c8c3c", "type": "opaque" },
+    { "id": "blue-op", "name": "Голубой непрозрачный", "hex": "#5aa6e0", "type": "opaque" },
+    { "id": "brown-op", "name": "Коричневый", "hex": "#6a3f22", "type": "opaque" },
+    { "id": "ce-red", "name": "Кошачий глаз красный", "hex": "#e0263c", "type": "catseye" },
+    { "id": "ce-orange", "name": "Кошачий глаз оранжевый", "hex": "#ff8a2a", "type": "catseye" },
+    { "id": "ce-yellow", "name": "Кошачий глаз жёлтый", "hex": "#ffd447", "type": "catseye" },
+    { "id": "ce-green", "name": "Кошачий глаз зелёный", "hex": "#3fc46a", "type": "catseye" },
+    { "id": "ce-blue", "name": "Кошачий глаз синий", "hex": "#3f7fe8", "type": "catseye" },
+    { "id": "ce-pink", "name": "Кошачий глаз розовый", "hex": "#ff6fa8", "type": "catseye" },
+    { "id": "ce-white", "name": "Кошачий глаз белый", "hex": "#eef2f5", "type": "catseye" },
+    { "id": "fl-green", "name": "Флуо салатовый", "hex": "#a8ff1f", "type": "fluo" },
+    { "id": "fl-orange", "name": "Флуо оранжевый", "hex": "#ff7a00", "type": "fluo" },
+    { "id": "fl-pink", "name": "Флуо розовый", "hex": "#ff3d9a", "type": "fluo" },
+    { "id": "fl-yellow", "name": "Флуо жёлтый", "hex": "#f4ff2b", "type": "fluo" },
+    { "id": "w-silver", "name": "Вольфрам серебро", "hex": "#dfe3e7", "type": "tungsten" },
+    { "id": "w-gold", "name": "Вольфрам золото", "hex": "#e3b45c", "type": "tungsten" },
+    { "id": "w-copper", "name": "Вольфрам медь", "hex": "#cf8458", "type": "tungsten" },
+    { "id": "w-black", "name": "Вольфрам чёрный", "hex": "#34373b", "type": "tungsten" }
+  ],
+  "pendants": [
+    { "id": "none", "name": "Без подвески", "hex": "" },
+    { "id": "white", "name": "Белая", "hex": "#f6f4ee" },
+    { "id": "yellow", "name": "Жёлтая", "hex": "#ffd23a" }
+  ],
+  "prices": {},
+  "stock": [
+    { "id": "s1", "title": "Уралка «Классика»", "qty": 12, "price": null, "photo": "", "config": { "shape": "uralka", "coating": "black", "size": 3, "beadShape": "round", "bead": "red-core", "pendant": "none" } },
+    { "id": "s2", "title": "Капля «Медь»", "qty": 8, "price": null, "photo": "", "config": { "shape": "kaplya", "coating": "copper", "size": 3, "beadShape": "faceted", "bead": "ce-green", "pendant": "white" } },
+    { "id": "s3", "title": "Гвоздик «Серебро»", "qty": 5, "price": null, "photo": "", "config": { "shape": "gvozdik", "coating": "silver", "size": 2.5, "beadShape": "round", "bead": "orange-core", "pendant": "none" } },
+    { "id": "s4", "title": "Муравей «Ночной»", "qty": 6, "price": null, "photo": "", "config": { "shape": "muravey", "coating": "black", "size": 3, "beadShape": "cube", "bead": "fl-green", "pendant": "yellow" } }
+  ],
+  "gallery": [
+    { "img": "assets/img/gallery/uralka-red-1.jpg", "title": "Уралка, чёрный, бисер красный с чёрной серединкой", "config": { "shape": "uralka", "coating": "black", "size": 3, "beadShape": "round", "bead": "red-core", "pendant": "none" } },
+    { "img": "assets/img/gallery/uralka-red-2.jpg", "title": "Партия уралок перед отправкой", "config": { "shape": "uralka", "coating": "black", "size": 3, "beadShape": "round", "bead": "red-core", "pendant": "none" } }
+  ],
+  "faq": [
+    { "q": "Почему вольфрам, а не свинец?", "a": "Вольфрам примерно в 1,7 раза тяжелее свинца. При том же весе мормышка получается заметно меньше: быстрее уходит на глубину, лучше передаёт игру и меньше настораживает рыбу." },
+    { "q": "Сколько ждать заказ?", "a": "То, что есть в наличии, отправляем в течение 1–2 дней. Мормышки под заказ мастер изготавливает за 1–2 недели в зависимости от объёма." },
+    { "q": "Как выбрать размер?", "a": "Самый ходовой размер — 3 мм. 2,5 мм — для мелководья и пассивной рыбы, 3,5–4 мм — для глубины и течения. Не уверены — напишите в комментарии к заказу, где ловите, и мастер подскажет." },
+    { "q": "Какой крючок будет на мормышке?", "a": "Крючок мастер подбирает под размер тела: Kumho, Gamakatsu или Lucky John. Номер крючка показан в конструкторе." },
+    { "q": "Можно ли бисер цвета, которого нет в конструкторе?", "a": "Да. Палитра у мастера очень большая — в конструкторе только ходовые цвета. Выберите «Нужен другой цвет» и опишите оттенок или пришлите фото." },
+    { "q": "Что такое подвеска?", "a": "Маленькая дополнительная бусина белого или жёлтого цвета на изгибе крючка. Добавляет мормышке заметности и привлекает рыбу в мутной воде." },
+    { "q": "Как оплатить?", "a": "При получении (самовывоз), наложенным платежом на почте или переводом. Онлайн-оплаты на сайте нет — после заказа мастер свяжется с вами и подтвердит детали." },
+    { "q": "Доставляете ли в Россию?", "a": "Да, Белпочтой или СДЭК. Для России цены показываются в российских рублях по курсу Нацбанка РБ." },
+    { "q": "Можно заказать без регистрации?", "a": "Да. Достаточно указать телефон и email. Личный кабинет создаётся автоматически по вашему email — в нём видны все заказы и их статусы." },
+    { "q": "Можно сделать уникальную мормышку?", "a": "Да, в рамках имеющихся форм и бисера мастер соберёт любую комбинацию. Если нужно что-то особенное — опишите в комментарии к заказу." }
+  ]
+}
