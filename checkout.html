@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Оформление заказа — Подлёдка</title>
+<meta name="description" content="Оформление заказа мормышек.">
+<link rel="canonical" href="https://alinaromanova17.github.io/podledka/checkout.html">
+<meta name="theme-color" content="#0a0d10">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Подлёдка">
+<meta property="og:title" content="Оформление заказа — Подлёдка">
+<meta property="og:description" content="Оформление заказа мормышек.">
+<meta property="og:url" content="https://alinaromanova17.github.io/podledka/checkout.html">
+<meta property="og:image" content="https://alinaromanova17.github.io/podledka/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/", "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js", "gsap/": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/"}}</script>
+<script>if (location.protocol === 'file:') document.addEventListener('DOMContentLoaded', () => { document.body.innerHTML = '<main style="max-width:560px;margin:18vh auto;padding:0 24px;font:16px/1.6 system-ui;color:#eaeef0"><h1 style="font:600 28px/1.2 system-ui;margin:0 0 16px">Сайт нужно запустить</h1><p style="color:#9aa6ae">Страница открыта как файл, и браузер блокирует 3D и конструктор. Закройте эту вкладку и дважды щёлкните файл <b style="color:#fff">«Открыть сайт.command»</b> в папке podledka — сайт откроется по адресу http://127.0.0.1:8765</p></main>'; document.body.style.background = '#0a0d10'; });</script>
+<meta name="robots" content="noindex">
+</head>
+<body>
+<main class="wrap">
+  <header class="page-hero"><nav class="crumbs" aria-label="Навигация"><a href="index.html">Главная</a><span>/</span><span>Оформление</span></nav><h1 class="h-lg">Оформление заказа</h1><p class="lead">Регистрация не нужна. По email автоматически создастся личный кабинет со статусами заказов.</p></header>
+  <div id="checkoutBox" class="checkout">
+    <form id="orderForm" novalidate>
+      <div class="form-block glass"><h2><span>01</span>Контакты</h2>
+        <div class="field"><label for="fName">Имя <span class="req">*</span></label><input class="input" id="fName" name="name" autocomplete="name" required><span class="err" data-err="name"></span></div>
+        <div class="form-row">
+          <div class="field"><label for="fPhone">Телефон <span class="req">*</span></label><input class="input" id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+375 29 123-45-67" required><span class="err" data-err="phone"></span></div>
+          <div class="field"><label for="fEmail">Email <span class="req">*</span></label><input class="input" id="fEmail" name="email" type="email" autocomplete="email" placeholder="ivan@mail.by" required><span class="err" data-err="email"></span></div>
+        </div>
+        <input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+      </div>
+      <div class="form-block glass"><h2><span>02</span>Доставка</h2>
+        <div class="radio-cards" role="radiogroup" aria-label="Страна">
+          <label class="radio-card"><input type="radio" name="country" value="BY" checked><b>Беларусь</b><small>Цены в BYN</small></label>
+          <label class="radio-card"><input type="radio" name="country" value="RU"><b>Россия</b><small>Цены в RUB по курсу НБРБ</small></label>
+        </div>
+        <div class="radio-cards" id="deliveryOpts" role="radiogroup" aria-label="Способ доставки"></div>
+        <div class="field" id="addressField"><label for="fAddr">Адрес или пункт выдачи <span class="req">*</span></label><input class="input" id="fAddr" name="address" autocomplete="street-address"><span class="err" data-err="address"></span></div>
+      </div>
+      <div class="form-block glass"><h2><span>03</span>Оплата</h2>
+        <div class="radio-cards" id="paymentOpts" role="radiogroup" aria-label="Способ оплаты"></div>
+        <div class="field"><label for="fComment">Комментарий</label><textarea class="textarea" id="fComment" name="comment" maxlength="1000" placeholder="Где ловите, пожелания по цвету, удобное время для связи"></textarea></div>
+        <label class="check"><input type="checkbox" name="consent"><span>Согласен(на) на обработку персональных данных в соответствии с <a href="privacy.html" target="_blank">политикой конфиденциальности</a></span></label>
+        <span class="err" data-err="consent"></span>
+        <button class="btn btn-primary" type="submit" style="width:100%">Отправить заказ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </form>
+    <aside class="order-summary glass" id="orderSummary"></aside>
+  </div>
+</main>
+<script type="module" src="assets/js/pages/checkout.js"></script>
+</body>
+</html>

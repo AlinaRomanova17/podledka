@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Конструктор мормышки — Подлёдка</title>
+<meta name="description" content="Соберите вольфрамовую мормышку онлайн: капля, муравей, уралка или гвоздик, покрытие, толщина, бисер и подвеска. Результат — в 3D до заказа.">
+<link rel="canonical" href="https://alinaromanova17.github.io/podledka/constructor.html">
+<meta name="theme-color" content="#0a0d10">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Подлёдка">
+<meta property="og:title" content="Конструктор мормышки — Подлёдка">
+<meta property="og:description" content="Соберите вольфрамовую мормышку онлайн: капля, муравей, уралка или гвоздик, покрытие, толщина, бисер и подвеска. Результат — в 3D до заказа.">
+<meta property="og:url" content="https://alinaromanova17.github.io/podledka/constructor.html">
+<meta property="og:image" content="https://alinaromanova17.github.io/podledka/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/", "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js", "gsap/": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/"}}</script>
+<script>if (location.protocol === 'file:') document.addEventListener('DOMContentLoaded', () => { document.body.innerHTML = '<main style="max-width:560px;margin:18vh auto;padding:0 24px;font:16px/1.6 system-ui;color:#eaeef0"><h1 style="font:600 28px/1.2 system-ui;margin:0 0 16px">Сайт нужно запустить</h1><p style="color:#9aa6ae">Страница открыта как файл, и браузер блокирует 3D и конструктор. Закройте эту вкладку и дважды щёлкните файл <b style="color:#fff">«Открыть сайт.command»</b> в папке podledka — сайт откроется по адресу http://127.0.0.1:8765</p></main>'; document.body.style.background = '#0a0d10'; });</script>
+</head>
+<body>
+<main class="cst">
+  <div class="cst-stage">
+    <div class="cst-canvas" id="cstCanvas"></div>
+    <div class="cst-tools">
+      <button class="icon-btn" id="zoomIn" type="button" aria-label="Приблизить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button class="icon-btn" id="zoomOut" type="button" aria-label="Отдалить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+      <button class="icon-btn" id="resetView" type="button" aria-label="Сбросить вид"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
+    </div>
+    <div class="cst-hint">Вращайте мышью или пальцем</div>
+  </div>
+  <div class="cst-panel">
+    <div class="cst-head">
+      <span class="eyebrow">Конструктор</span>
+      <h1 id="cstTitle">Мормышка</h1>
+      <p id="cstLine"></p>
+      <div id="cstPrice"></div>
+    </div>
+    <nav class="cst-steps" id="cstSteps" role="tablist" aria-label="Шаги"></nav>
+
+    <section class="cst-step" data-step="shape"><h2 class="cst-h">Форма тела <span>01</span></h2><div class="opt-grid" id="optShape"></div></section>
+    <section class="cst-step" data-step="coating"><h2 class="cst-h">Покрытие <span>02</span></h2><div class="chips" id="optCoating"></div><p class="cst-note">Тело — вольфрам, гладкое, с одним отверстием под леску.</p></section>
+    <section class="cst-step" data-step="size"><h2 class="cst-h">Толщина тела, мм <span>03</span></h2><div class="seg" id="optSize" role="group" aria-label="Толщина"></div><p class="cst-note" id="hookInfo"></p></section>
+    <section class="cst-step" data-step="bead"><h2 class="cst-h">Бисер <span>04</span></h2>
+      <div class="cst-sub"><div class="seg" id="optBeadShape" role="group" aria-label="Форма бусины"></div></div>
+      <div class="chips" id="beadFilter" style="margin:18px 0"></div>
+      <div class="swatches" id="optBead"></div>
+      <p id="beadName"></p>
+      <button class="text-btn" id="customToggle" type="button" aria-expanded="false" aria-controls="customWrap">Нужен другой цвет?</button>
+      <div class="custom-wrap" id="customWrap" hidden><div class="field"><label for="customColor">Опишите оттенок — у мастера огромная палитра</label><textarea class="textarea" id="customColor" maxlength="200" placeholder="Например: зелёный перламутр, как на фото в Telegram"></textarea></div></div>
+    </section>
+    <section class="cst-step" data-step="pendant"><h2 class="cst-h">Подвеска <span>05</span></h2><div class="opt-grid" id="optPendant"></div><p class="cst-note">Маленькая бусина на изгибе крючка — делает мормышку заметнее в мутной воде.</p></section>
+    <section class="cst-step" data-step="summary"><h2 class="cst-h">Итог <span>06</span></h2>
+      <dl class="sum-list" id="sumList"></dl>
+      <div class="cst-qty"><span class="muted">Количество</span>
+        <div class="qty"><button type="button" id="qtyMinus" aria-label="Меньше">−</button><input id="qtyInput" type="number" min="1" max="999" value="1" aria-label="Количество"><button type="button" id="qtyPlus" aria-label="Больше">+</button></div></div>
+      <div class="mob-actions"><button class="btn btn-sm" type="button" data-fav><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 3.9 4 7.4 4c2 0 3.5 1.1 4.6 2.7C13.1 5.1 14.6 4 16.6 4c3.5 0 5.8 3.6 4.6 7.1-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg>В избранное</button><button class="btn btn-sm" type="button" data-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Поделиться</button></div>
+    </section>
+
+    <div class="cst-bar">
+      <div class="bar-price" data-bar-price></div>
+      <button class="btn btn-sm" id="barBack" type="button">Назад</button>
+      <button class="icon-btn bar-desk" type="button" data-fav aria-label="В избранное"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.6 7.6 3.9 4 7.4 4c2 0 3.5 1.1 4.6 2.7C13.1 5.1 14.6 4 16.6 4c3.5 0 5.8 3.6 4.6 7.1-1.7 4.8-9.2 9.4-9.2 9.4z"/></svg></button>
+      <button class="icon-btn bar-desk" type="button" data-share aria-label="Поделиться ссылкой"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></button>
+      <button class="btn btn-primary btn-sm" id="barNext" type="button">Далее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button class="btn btn-primary" id="barAdd" type="button" data-add-cart><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>В корзину</button>
+    </div>
+  </div>
+</main>
+<script type="module" src="assets/js/pages/constructor.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /cart.html
+Disallow: /checkout.html
+Disallow: /account.html
+Disallow: /thanks.html
+
+Sitemap: https://alinaromanova17.github.io/podledka/sitemap.xml
