@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../assets/css/main.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<style>
+body{width:800px;height:420px;overflow:hidden;padding:0}
+.og{position:relative;width:800px;height:420px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0 0 0 48px}
+.og h1{font:700 52px/1 var(--font-display);letter-spacing:-.03em;position:relative;display:inline-block;padding-bottom:12px}
+.og h1::after{content:'';position:absolute;left:0;right:-8px;bottom:0;height:3px;background:#eaeef0;border-radius:2px}
+.og p{color:var(--muted);font-size:18px;margin:22px 0 0;max-width:22ch;line-height:1.4}
+.og .eyebrow{margin-bottom:22px}
+#c{position:absolute;right:0;top:0;width:470px;height:420px}
+</style></head><body>
+<div class="fog"><div class="layer"><i></i><i></i><i></i><i></i></div></div>
+<div class="og"><div><span class="eyebrow">Ручная работа · Рогачёв</span><br><h1>подлёдка</h1><p>Вольфрамовые мормышки. Соберите свою в 3D-конструкторе</p></div></div>
+<div id="c"></div>
+<script type="module">
+import { JigViewer } from '../assets/js/jig3d.js';
+const cat = await fetch('../assets/data/catalog.json').then(r=>r.json());
+const v = new JigViewer(document.getElementById('c'), { fill: 0.95, idle: false });
+v.setConfig({shape:'uralka',coating:'silver',size:3,beadShape:'round',bead:'red-core',pendant:'none'}, cat, false);
+v.pivot.rotation.set(0.15,-0.4,0.05);
+</script></body></html>
